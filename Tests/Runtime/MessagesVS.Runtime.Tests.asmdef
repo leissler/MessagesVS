@@ -1,0 +1,19 @@
+{
+    "name": "MessagesVS.Runtime.Tests",
+    "rootNamespace": "MessagesVS.Tests",
+    "references": [
+        "VisualScript.Runtime.Core",
+        "MessagesVS.Runtime",
+        "UnityEngine.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ]
+}

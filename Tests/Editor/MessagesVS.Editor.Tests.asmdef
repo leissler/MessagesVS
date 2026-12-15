@@ -1,0 +1,24 @@
+{
+    "name": "MessagesVS.Editor.Tests",
+    "rootNamespace": "MessagesVS.Tests",
+    "references": [
+        "VisualScript.Runtime.Core",
+        "VisualScript.Editor.Core",
+        "MessagesVS.Runtime",
+        "MessagesVS.Editor",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ]
+}
