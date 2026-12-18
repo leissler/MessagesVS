@@ -42,7 +42,7 @@ Messages is free and adds these to Visual Script by Catsoft Works:
 
 ## Requirements
 
-| | Version |
+| Requirement | Version |
 | --- | --- |
 | Unity | 6000.6.4 or newer |
 | [Visual Script](https://docs.visualscript.dev) by Catsoft Works | 1.0.4 or newer |
