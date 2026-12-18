@@ -1,0 +1,27 @@
+{
+  "name": "com.bionic-productions.messages",
+  "version": "1.0.0",
+  "displayName": "Messages for Visual Script",
+  "description": "Observer-style messages for Visual Script: an Event broadcasts a Message with values attached, and any number of other Events react to it. The sender does not know who listens. The Messages window shows where each Message is broadcast and received, and every broadcast in Play Mode.",
+  "unity": "6000.6",
+  "unityRelease": "4f1",
+  "documentationUrl": "https://messages.bionic-productions.com/",
+  "changelogUrl": "https://github.com/leissler/MessagesVS/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/leissler/MessagesVS/blob/main/LICENSE.md",
+  "license": "MIT",
+  "dependencies": {
+    "works.catsoft.visualscript": "1.0.4"
+  },
+  "keywords": [
+    "Visual Script",
+    "Game Creator 3",
+    "messages",
+    "events",
+    "observer",
+    "event bus"
+  ],
+  "author": {
+    "name": "bionic productions",
+    "url": "https://bionic-productions.com"
+  }
+}

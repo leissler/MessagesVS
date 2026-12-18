@@ -6,8 +6,10 @@ First public version. It comes with ActionFlow 3 and works without it.
 
 ### Changed
 
-- Messages is a folder in `Assets` (`Assets/Plugins/bionic/MessagesVS`), no
-  longer a package in `Packages`.
+- From the Asset Store and with ActionFlow 3, Messages is the folder
+  `Assets/Plugins/bionic/MessagesVS`. From GitHub, it is the package
+  `com.bionic-productions.messages`. Both have the same files. The test
+  versions were the package `community.visualscript-messages`.
 - The assemblies and namespaces are `MessagesVS.Runtime` and
   `MessagesVS.Editor`; they were `VisualScript.Runtime.Messages` and
   `VisualScript.Editor.Messages`. Data saved with 0.2.0 names the old ones:

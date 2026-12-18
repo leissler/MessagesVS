@@ -9,20 +9,30 @@ Developed and tested with Unity 6000.6.4f1 and Visual Script 1.0.7 on macOS.
 
 ## Install
 
-Messages is the folder `Assets/Plugins/bionic/MessagesVS`. It needs Visual
-Script by Catsoft Works in the project.
+Messages needs Visual Script by Catsoft Works in the project. There are three
+ways to get it, all with the same files:
 
-- **With ActionFlow 3.** ActionFlow 3 comes with Messages: importing
-  ActionFlow 3 installs this folder too. Broadcast Message, On Receive Message
-  and Wait for Message are nodes in its graphs like every other instruction
-  and trigger.
-- **On its own.** Messages needs nothing of ActionFlow 3: the folder alone
-  is the whole product.
+- **From the Asset Store.** Messages is the folder
+  `Assets/Plugins/bionic/MessagesVS`. It needs nothing of ActionFlow 3: the
+  folder alone is the whole product.
+- **With ActionFlow 3.** Importing ActionFlow 3 installs the same folder.
+  Broadcast Message, On Receive Message and Wait for Message are nodes in its
+  graphs like every other instruction and trigger.
+- **From GitHub.** In **Window > Package Manager**, click **+**, choose
+  **Install package from git URL** and enter
+  `https://github.com/leissler/MessagesVS.git#1.0.0`. The number after `#` is
+  the version. Messages is then the package `com.bionic-productions.messages`
+  in `Packages`. Unity needs Git on the computer for this.
 
-Wherever the folder comes from, it has the same files, so a project never has
-Messages twice: importing it again updates the folder. Import the newer one
+The folder is the same from the Asset Store and from ActionFlow 3, so a project
+never has it twice: importing it again updates the folder. Import the newer one
 last, and untick the `MessagesVS` folder in Unity's import window to keep the
 version you have.
+
+The package and the folder cannot be in one project together. Remove the
+package before you import the folder, or delete the folder before you add the
+package. Your Messages and Events keep working, because both have the same
+files.
 
 ## Try it
 
@@ -180,8 +190,9 @@ Message.
 ## Coming from 0.2.0
 
 Versions 0.1.0 and 0.2.0 were test versions, installed as a package named
-`community.visualscript-messages`. Version 1.0.0 is a folder in `Assets`, and
-its assemblies and namespaces have new names:
+`community.visualscript-messages`. Version 1.0.0 is a folder in `Assets` or
+the package `com.bionic-productions.messages`, and its assemblies and
+namespaces have new names:
 
 | 0.2.0 | 1.0.0 |
 | --- | --- |
@@ -199,8 +210,10 @@ Scripts need the new namespace in their `using` lines.
 
 `Tests/Editor` has 18 Edit Mode tests and `Tests/Runtime` has 27 Play Mode
 tests, in the assemblies `MessagesVS.Editor.Tests` and
-`MessagesVS.Runtime.Tests`. The packages for customers leave the `Tests`
-folder out.
+`MessagesVS.Runtime.Tests`. The Asset Store package leaves the `Tests` folder
+out. The package from GitHub has it, but Unity compiles the tests only when the
+project's `Packages/manifest.json` lists `com.bionic-productions.messages` under
+`testables`.
 
 The Edit Mode tests leave the editor as they found it. `MessageTestRunFixture`
 puts back the window places Unity notes in the editor's preferences, and a
